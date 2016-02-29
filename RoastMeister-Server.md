@@ -1,5 +1,3 @@
-# RoastMeister-Server
-
 ## API Protocol
 
 **Header**
