@@ -1,5 +1,3 @@
-## API Protocol
-
 **Header**
 ```
 Content-Type: application/x-www-form-urlencoded,
